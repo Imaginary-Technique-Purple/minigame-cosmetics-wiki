@@ -1,0 +1,6492 @@
+{
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-12-15T13:13:16.507Z",
+  "categories": [
+    {
+      "enumName": "PROJECTILE_TRAIL",
+      "id": 0,
+      "key": "projectile_trail"
+    },
+    {
+      "enumName": "VICTORY_DANCE",
+      "id": 1,
+      "key": "victory_dance"
+    },
+    {
+      "enumName": "FINAL_KILL",
+      "id": 2,
+      "key": "final_kill"
+    },
+    {
+      "enumName": "SPRAY",
+      "id": 3,
+      "key": "spray"
+    },
+    {
+      "enumName": "DEATH_CRY",
+      "id": 4,
+      "key": "death_cry"
+    },
+    {
+      "enumName": "SHOPKEEPER_SKIN",
+      "id": 5,
+      "key": "shopkeeper_skin"
+    },
+    {
+      "enumName": "KILL_MESSAGE",
+      "id": 6,
+      "key": "kill_message"
+    },
+    {
+      "enumName": "GLYPH",
+      "id": 7,
+      "key": "glyph"
+    },
+    {
+      "enumName": "BED_DESTROY",
+      "id": 8,
+      "key": "bed_destroy"
+    },
+    {
+      "enumName": "WOOD_SKIN",
+      "id": 9,
+      "key": "wood_skin"
+    },
+    {
+      "enumName": "ISLAND_TOPPER",
+      "id": 10,
+      "key": "island_topper"
+    }
+  ],
+  "capabilities": [
+    {
+      "name": "IS_IN_GAME",
+      "returnType": "Boolean"
+    },
+    {
+      "name": "GET_ARENA_ID",
+      "returnType": "String"
+    },
+    {
+      "name": "GET_ARENA_LOCATION",
+      "returnType": "Location"
+    },
+    {
+      "name": "GET_SHOP_LOCATIONS",
+      "returnType": "List"
+    },
+    {
+      "name": "GET_UPGRADE_LOCATIONS",
+      "returnType": "List"
+    },
+    {
+      "name": "GET_TEAM_OF_PLAYER",
+      "returnType": "String"
+    },
+    {
+      "name": "GET_TEAM_SPAWN",
+      "returnType": "Location"
+    },
+    {
+      "name": "GET_GENERATOR_LOCATIONS",
+      "returnType": "List"
+    },
+    {
+      "name": "GET_OBJECTIVE_LOCATION",
+      "returnType": "Location"
+    },
+    {
+      "name": "GET_GAME_PHASE",
+      "returnType": "GamePhase"
+    },
+    {
+      "name": "OPEN_SHOP",
+      "returnType": "Boolean"
+    },
+    {
+      "name": "OPEN_UPGRADES",
+      "returnType": "Boolean"
+    }
+  ],
+  "triggers": [
+    "KILL",
+    "FINAL_KILL",
+    "DEATH",
+    "PROJECTILE_HIT",
+    "GENERATOR_COLLECT",
+    "BED_DESTROY",
+    "ARENA_WIN",
+    "ARENA_LOSS",
+    "ARENA_START",
+    "ARENA_END",
+    "PLAYER_JOIN",
+    "PLAYER_QUIT",
+    "SHOP_BUY"
+  ],
+  "priorities": [
+    "LOWEST",
+    "LOW",
+    "NORMAL",
+    "HIGH",
+    "HIGHEST",
+    "MONITOR"
+  ],
+  "operators": [
+    "literal",
+    "ref",
+    "call",
+    "field",
+    "coalesce",
+    "if",
+    "and",
+    "or",
+    "not",
+    "eq",
+    "ne",
+    "gt",
+    "gte",
+    "lt",
+    "lte",
+    "add",
+    "subtract",
+    "multiply",
+    "divide",
+    "concat",
+    "lower",
+    "upper",
+    "contains",
+    "size",
+    "first",
+    "map",
+    "filter",
+    "flatMap",
+    "lookup",
+    "convert",
+    "list",
+    "object",
+    "sequence",
+    "let"
+  ],
+  "animationSteps": [
+    "particle",
+    "particle-movement",
+    "particle-cone",
+    "particle-geometry",
+    "place-block",
+    "display-hologram",
+    "simple-entity",
+    "entity-explosion",
+    "entity-flying",
+    "flying-head",
+    "particle-text",
+    "firework",
+    "world-time",
+    "world-weather",
+    "ride-entity",
+    "falling-block",
+    "guided-entity",
+    "passenger-chain",
+    "player-action",
+    "entity-hit",
+    "block-wave",
+    "projectile-launch",
+    "projectile-impact",
+    "safe-explosion",
+    "steered-mount",
+    "temporary-items",
+    "configured-entity",
+    "entity-scene",
+    "armor-stand",
+    "orbit-entity",
+    "player-motion",
+    "firework-burst",
+    "lightning",
+    "radial-impulse",
+    "entity-path",
+    "guardian-beam",
+    "blocks-virus",
+    "repeat",
+    "colored-dust",
+    "sound",
+    "delay",
+    "sequence",
+    "parallel",
+    "random-of",
+    "condition",
+    "emit-to"
+  ],
+  "animationStepSpecs": {
+    "particle": {
+      "fields": {
+        "particle": {
+          "kind": "any",
+          "default": "VILLAGER_HAPPY"
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "speed": {
+          "kind": "number",
+          "default": 1
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "particle-movement": {
+      "fields": {
+        "dust_color_r": {
+          "kind": "integer",
+          "default": -1
+        },
+        "dust_color_g": {
+          "kind": "integer",
+          "default": -1
+        },
+        "dust_color_b": {
+          "kind": "integer",
+          "default": -1
+        },
+        "dust_size": {
+          "kind": "number",
+          "default": 1
+        },
+        "particle": {
+          "kind": "any",
+          "default": "REDSTONE"
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "from_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "to_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 20
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "particle-cone": {
+      "fields": {
+        "particle": {
+          "kind": "any",
+          "default": "FLAME"
+        },
+        "width": {
+          "kind": "number",
+          "default": 1
+        },
+        "particles-per-ring": {
+          "kind": "integer",
+          "default": 5
+        },
+        "height": {
+          "kind": "number",
+          "default": 3
+        },
+        "twists": {
+          "kind": "integer",
+          "default": 1
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "aim-at-related": {
+          "kind": "boolean",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "particle-geometry": {
+      "fields": {
+        "shape": {
+          "kind": "any",
+          "default": "RING"
+        },
+        "color": {
+          "kind": "any",
+          "default": null
+        },
+        "particle": {
+          "kind": "any",
+          "default": "REDSTONE"
+        },
+        "points": {
+          "kind": "integer",
+          "default": 24
+        },
+        "radius": {
+          "kind": "number",
+          "default": null
+        },
+        "height": {
+          "kind": "number",
+          "default": null
+        },
+        "turns": {
+          "kind": "number",
+          "default": null
+        },
+        "sides": {
+          "kind": "integer",
+          "default": 5
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "place-block": {
+      "fields": {
+        "material": {
+          "kind": "any",
+          "default": ""
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "display-hologram": {
+      "fields": {
+        "lines": {
+          "kind": "any",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "simple-entity": {
+      "fields": {
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "radius_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "away-from-main": {
+          "kind": "boolean",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "textures": {
+          "kind": "any",
+          "default": null
+        },
+        "velocity_x": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_y": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_z": {
+          "kind": "number",
+          "default": null
+        },
+        "material": {
+          "kind": "any",
+          "default": null
+        },
+        "entity": {
+          "kind": "any",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "entity-explosion": {
+      "fields": {
+        "count": {
+          "kind": "integer",
+          "default": 10
+        },
+        "radius_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "away-from-main": {
+          "kind": "boolean",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "textures": {
+          "kind": "any",
+          "default": null
+        },
+        "velocity_x": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_y": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_z": {
+          "kind": "number",
+          "default": null
+        },
+        "material": {
+          "kind": "any",
+          "default": null
+        },
+        "entity": {
+          "kind": "any",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "entity-flying": {
+      "fields": {
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "radius_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 30
+        },
+        "away-from-main": {
+          "kind": "boolean",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "textures": {
+          "kind": "any",
+          "default": null
+        },
+        "velocity_x": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_y": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_z": {
+          "kind": "number",
+          "default": null
+        },
+        "material": {
+          "kind": "any",
+          "default": null
+        },
+        "entity": {
+          "kind": "any",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "flying-head": {
+      "fields": {
+        "texture": {
+          "kind": "any",
+          "default": null
+        },
+        "owner": {
+          "kind": "any",
+          "default": null
+        },
+        "velocity_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "velocity_y": {
+          "kind": "number",
+          "default": 0.5
+        },
+        "velocity_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 30
+        },
+        "yaw-per-tick": {
+          "kind": "number",
+          "default": 0
+        },
+        "trail-particle": {
+          "kind": "any",
+          "default": null
+        },
+        "trail-particle-count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "particle-text": {
+      "fields": {
+        "text": {
+          "kind": "any",
+          "default": ""
+        },
+        "particle": {
+          "kind": "any",
+          "default": "FIREWORKS_SPARK"
+        },
+        "size": {
+          "kind": "integer",
+          "default": 5
+        },
+        "density": {
+          "kind": "number",
+          "default": 0.15
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "firework": {
+      "fields": {
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 1
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "detonate-ticks": {
+          "kind": "integer",
+          "default": 0
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "world-time": {
+      "fields": {
+        "time": {
+          "kind": "integer",
+          "default": 6000
+        },
+        "relative": {
+          "kind": "boolean",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "world-weather": {
+      "fields": {
+        "weather": {
+          "kind": "any",
+          "default": "CLEAR"
+        }
+      },
+      "children": []
+    },
+    "ride-entity": {
+      "fields": {
+        "entity_type": {
+          "kind": "any",
+          "default": ""
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "falling-block": {
+      "fields": {
+        "material": {
+          "kind": "any",
+          "default": "ANVIL"
+        },
+        "data": {
+          "kind": "integer",
+          "default": 0
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "radius_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "velocity_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "velocity_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "velocity_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "drop-items": {
+          "kind": "boolean",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "guided-entity": {
+      "fields": {
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "target": {
+          "kind": "any",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "radius": {
+          "kind": "number",
+          "default": 0
+        },
+        "speed": {
+          "kind": "number",
+          "default": 0.3
+        },
+        "stop-distance": {
+          "kind": "number",
+          "default": 1
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "passenger-chain": {
+      "fields": {
+        "entity_types": {
+          "kind": "any",
+          "default": null
+        },
+        "mount-main-player": {
+          "kind": "boolean",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "player-action": {
+      "fields": {
+        "actions": {
+          "kind": "any",
+          "default": null
+        },
+        "action": {
+          "kind": "any",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 200
+        },
+        "cooldown-ticks": {
+          "kind": "integer",
+          "default": 0
+        },
+        "cancel-event": {
+          "kind": "boolean",
+          "default": null
+        }
+      },
+      "children": [
+        "step"
+      ]
+    },
+    "entity-hit": {
+      "fields": {
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 200
+        },
+        "cooldown-ticks": {
+          "kind": "integer",
+          "default": 5
+        },
+        "max-triggers": {
+          "kind": "integer",
+          "default": 8
+        },
+        "owner-only": {
+          "kind": "boolean",
+          "default": null
+        },
+        "cancel-damage": {
+          "kind": "boolean",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": [
+        "step"
+      ]
+    },
+    "block-wave": {
+      "fields": {
+        "materials": {
+          "kind": "any",
+          "default": null
+        },
+        "excluded-materials": {
+          "kind": "any",
+          "default": null
+        },
+        "radius": {
+          "kind": "integer",
+          "default": 5
+        },
+        "interval-ticks": {
+          "kind": "integer",
+          "default": 5
+        },
+        "hold-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "projectile-launch": {
+      "fields": {
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "speed": {
+          "kind": "number",
+          "default": 3
+        },
+        "spread": {
+          "kind": "number",
+          "default": 0
+        },
+        "incendiary": {
+          "kind": "boolean",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        }
+      },
+      "children": []
+    },
+    "projectile-impact": {
+      "fields": {
+        "source": {
+          "kind": "any",
+          "default": null
+        },
+        "target": {
+          "kind": "any",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "speed": {
+          "kind": "number",
+          "default": null
+        },
+        "spread": {
+          "kind": "number",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "source-offset_x": {
+          "kind": "number",
+          "default": null
+        },
+        "source-offset_y": {
+          "kind": "number",
+          "default": null
+        },
+        "source-offset_z": {
+          "kind": "number",
+          "default": null
+        },
+        "target-offset_x": {
+          "kind": "number",
+          "default": null
+        },
+        "target-offset_y": {
+          "kind": "number",
+          "default": null
+        },
+        "target-offset_z": {
+          "kind": "number",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": [
+        "on-impact"
+      ]
+    },
+    "safe-explosion": {
+      "fields": {
+        "huge": {
+          "kind": "boolean",
+          "default": null
+        },
+        "volume": {
+          "kind": "number",
+          "default": null
+        },
+        "pitch": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": null
+        },
+        "break-material": {
+          "kind": "string",
+          "default": null
+        },
+        "sound": {
+          "kind": "string",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "steered-mount": {
+      "fields": {
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "speed": {
+          "kind": "number",
+          "default": 0.5
+        },
+        "vertical-multiplier": {
+          "kind": "number",
+          "default": 1
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 200
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "temporary-items": {
+      "fields": {
+        "material": {
+          "kind": "any",
+          "default": "STICK"
+        },
+        "data": {
+          "kind": "integer",
+          "default": 0
+        },
+        "display-name": {
+          "kind": "any",
+          "default": null
+        },
+        "slot": {
+          "kind": "integer",
+          "default": -1
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 200
+        }
+      },
+      "children": []
+    },
+    "configured-entity": {
+      "fields": {
+        "helmet-material": {
+          "kind": "any",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "helmet-texture": {
+          "kind": "any",
+          "default": null
+        },
+        "custom-name": {
+          "kind": "any",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "baby": {
+          "kind": "boolean",
+          "default": null
+        },
+        "tamed": {
+          "kind": "boolean",
+          "default": null
+        },
+        "saddled": {
+          "kind": "boolean",
+          "default": null
+        },
+        "invisible": {
+          "kind": "boolean",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "entity-scene": {
+      "fields": {
+        "entities": {
+          "kind": "any",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "mount-main-player": {
+          "kind": "boolean",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "stack_entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "velocity": {
+          "kind": "any",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "stack_size": {
+          "kind": "integer",
+          "default": 1
+        },
+        "velocity_x": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_y": {
+          "kind": "number",
+          "default": null
+        },
+        "velocity_z": {
+          "kind": "number",
+          "default": null
+        },
+        "fire-ticks": {
+          "kind": "integer",
+          "default": 0
+        },
+        "fuse-ticks": {
+          "kind": "integer",
+          "default": -1
+        },
+        "baby": {
+          "kind": "boolean",
+          "default": null
+        },
+        "stack_baby": {
+          "kind": "boolean",
+          "default": null
+        },
+        "invisible": {
+          "kind": "boolean",
+          "default": null
+        },
+        "stack_invisible": {
+          "kind": "boolean",
+          "default": null
+        },
+        "ai": {
+          "kind": "boolean",
+          "default": null
+        },
+        "gravity": {
+          "kind": "boolean",
+          "default": null
+        },
+        "tamed": {
+          "kind": "boolean",
+          "default": null
+        },
+        "saddled": {
+          "kind": "boolean",
+          "default": null
+        },
+        "powered": {
+          "kind": "boolean",
+          "default": null
+        },
+        "helmet-material": {
+          "kind": "string",
+          "default": null
+        },
+        "helmet-texture": {
+          "kind": "string",
+          "default": null
+        },
+        "main-hand-material": {
+          "kind": "string",
+          "default": null
+        },
+        "custom-name": {
+          "kind": "string",
+          "default": null
+        },
+        "dye-color": {
+          "kind": "string",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "armor-stand": {
+      "fields": {
+        "small": {
+          "kind": "boolean",
+          "default": null
+        },
+        "arms": {
+          "kind": "boolean",
+          "default": null
+        },
+        "base-plate": {
+          "kind": "boolean",
+          "default": null
+        },
+        "invisible": {
+          "kind": "boolean",
+          "default": null
+        },
+        "head-pose": {
+          "kind": "any",
+          "default": null
+        },
+        "body-pose": {
+          "kind": "any",
+          "default": null
+        },
+        "left-arm-pose": {
+          "kind": "any",
+          "default": null
+        },
+        "right-arm-pose": {
+          "kind": "any",
+          "default": null
+        },
+        "offset_x": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": null
+        },
+        "offset_z": {
+          "kind": "number",
+          "default": null
+        },
+        "rise-per-tick": {
+          "kind": "number",
+          "default": null
+        },
+        "yaw-per-tick": {
+          "kind": "number",
+          "default": null
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "helmet-material": {
+          "kind": "string",
+          "default": null
+        },
+        "helmet-texture": {
+          "kind": "string",
+          "default": null
+        },
+        "main-hand-material": {
+          "kind": "string",
+          "default": null
+        },
+        "custom-name": {
+          "kind": "string",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "orbit-entity": {
+      "fields": {
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 4
+        },
+        "radius": {
+          "kind": "number",
+          "default": 2
+        },
+        "height": {
+          "kind": "number",
+          "default": 1
+        },
+        "degrees-per-tick": {
+          "kind": "number",
+          "default": 5
+        },
+        "bob-amplitude": {
+          "kind": "number",
+          "default": 0
+        },
+        "bob-cycles": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "player-motion": {
+      "fields": {
+        "mode": {
+          "kind": "any",
+          "default": "ABSOLUTE"
+        },
+        "target": {
+          "kind": "any",
+          "default": null
+        },
+        "x": {
+          "kind": "number",
+          "default": 0
+        },
+        "y": {
+          "kind": "number",
+          "default": 0
+        },
+        "z": {
+          "kind": "number",
+          "default": 0
+        },
+        "speed": {
+          "kind": "number",
+          "default": 1
+        }
+      },
+      "children": []
+    },
+    "firework-burst": {
+      "fields": {
+        "effect-type": {
+          "kind": "any",
+          "default": "BALL"
+        },
+        "colors": {
+          "kind": "any",
+          "default": null
+        },
+        "fade-colors": {
+          "kind": "any",
+          "default": null
+        },
+        "flicker": {
+          "kind": "boolean",
+          "default": null
+        },
+        "trail": {
+          "kind": "boolean",
+          "default": null
+        },
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "power": {
+          "kind": "integer",
+          "default": 0
+        },
+        "radius_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "detonate-ticks": {
+          "kind": "integer",
+          "default": 0
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "lightning": {
+      "fields": {
+        "count": {
+          "kind": "integer",
+          "default": 1
+        },
+        "radius_x": {
+          "kind": "number",
+          "default": 0
+        },
+        "radius_z": {
+          "kind": "number",
+          "default": 0
+        },
+        "offset_y": {
+          "kind": "number",
+          "default": 0
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "radial-impulse": {
+      "fields": {
+        "radius": {
+          "kind": "number",
+          "default": 5
+        },
+        "horizontal-force": {
+          "kind": "number",
+          "default": 1
+        },
+        "vertical-force": {
+          "kind": "number",
+          "default": 0.5
+        },
+        "inward": {
+          "kind": "boolean",
+          "default": null
+        },
+        "include-players": {
+          "kind": "boolean",
+          "default": null
+        },
+        "include-main-player": {
+          "kind": "boolean",
+          "default": null
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "entity-path": {
+      "fields": {
+        "waypoints": {
+          "kind": "any",
+          "default": null
+        },
+        "entity_type": {
+          "kind": "any",
+          "default": null
+        },
+        "segment-ticks": {
+          "kind": "integer",
+          "default": 10
+        },
+        "loops": {
+          "kind": "integer",
+          "default": 1
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "guardian-beam": {
+      "fields": {
+        "source": {
+          "kind": "any",
+          "default": null
+        },
+        "target": {
+          "kind": "any",
+          "default": null
+        },
+        "source-offset-y": {
+          "kind": "number",
+          "default": 0
+        },
+        "target-offset-y": {
+          "kind": "number",
+          "default": 0
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 60
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "blocks-virus": {
+      "fields": {
+        "materials": {
+          "kind": "any",
+          "default": null
+        },
+        "radius": {
+          "kind": "integer",
+          "default": 2
+        },
+        "count": {
+          "kind": "integer",
+          "default": 20
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 100
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "repeat": {
+      "fields": {
+        "rate-per-second": {
+          "kind": "number",
+          "default": 1
+        },
+        "duration-ticks": {
+          "kind": "integer",
+          "default": 20
+        }
+      },
+      "children": [
+        "step"
+      ]
+    },
+    "colored-dust": {
+      "fields": {
+        "r": {
+          "kind": "integer",
+          "default": 0
+        },
+        "g": {
+          "kind": "integer",
+          "default": 0
+        },
+        "b": {
+          "kind": "integer",
+          "default": 0
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "sound": {
+      "fields": {
+        "sound": {
+          "kind": "any",
+          "default": "ENTITY_PLAYER_LEVELUP"
+        },
+        "volume": {
+          "kind": "number",
+          "default": 1
+        },
+        "pitch": {
+          "kind": "number",
+          "default": 1
+        },
+        "location": {
+          "kind": "string",
+          "default": "MAIN"
+        },
+        "anchor": {
+          "kind": "string",
+          "default": null
+        }
+      },
+      "children": []
+    },
+    "delay": {
+      "fields": {
+        "ticks": {
+          "kind": "integer",
+          "default": 20
+        }
+      },
+      "children": []
+    },
+    "sequence": {
+      "fields": {},
+      "children": [
+        "steps"
+      ]
+    },
+    "parallel": {
+      "fields": {},
+      "children": [
+        "steps"
+      ]
+    },
+    "random-of": {
+      "fields": {},
+      "children": [
+        "options"
+      ]
+    },
+    "condition": {
+      "fields": {
+        "variable": {
+          "kind": "any",
+          "default": "true"
+        },
+        "equals": {
+          "kind": "any",
+          "default": null
+        },
+        "then.type": {
+          "kind": "any",
+          "default": "particle"
+        }
+      },
+      "children": [
+        "then"
+      ]
+    },
+    "emit-to": {
+      "fields": {
+        "audience": {
+          "kind": "any",
+          "default": "SELF"
+        },
+        "effect.type": {
+          "kind": "any",
+          "default": "particle"
+        },
+        "radius": {
+          "kind": "number",
+          "default": 50
+        }
+      },
+      "children": [
+        "effect"
+      ]
+    }
+  },
+  "rarities": [
+    "COMMON",
+    "RARE",
+    "EPIC",
+    "LEGENDARY"
+  ],
+  "anchors": [
+    "MAIN",
+    "MAIN_STATIC",
+    "RELATED",
+    "RELATED_STATIC"
+  ],
+  "materials": [
+    "AIR",
+    "STONE",
+    "GRASS",
+    "DIRT",
+    "COBBLESTONE",
+    "WOOD",
+    "SAPLING",
+    "BEDROCK",
+    "WATER",
+    "STATIONARY_WATER",
+    "LAVA",
+    "STATIONARY_LAVA",
+    "SAND",
+    "GRAVEL",
+    "GOLD_ORE",
+    "IRON_ORE",
+    "COAL_ORE",
+    "LOG",
+    "LEAVES",
+    "SPONGE",
+    "GLASS",
+    "LAPIS_ORE",
+    "LAPIS_BLOCK",
+    "DISPENSER",
+    "SANDSTONE",
+    "NOTE_BLOCK",
+    "BED_BLOCK",
+    "POWERED_RAIL",
+    "DETECTOR_RAIL",
+    "PISTON_STICKY_BASE",
+    "WEB",
+    "LONG_GRASS",
+    "DEAD_BUSH",
+    "PISTON_BASE",
+    "PISTON_EXTENSION",
+    "WOOL",
+    "PISTON_MOVING_PIECE",
+    "YELLOW_FLOWER",
+    "RED_ROSE",
+    "BROWN_MUSHROOM",
+    "RED_MUSHROOM",
+    "GOLD_BLOCK",
+    "IRON_BLOCK",
+    "DOUBLE_STEP",
+    "STEP",
+    "BRICK",
+    "TNT",
+    "BOOKSHELF",
+    "MOSSY_COBBLESTONE",
+    "OBSIDIAN",
+    "TORCH",
+    "FIRE",
+    "MOB_SPAWNER",
+    "WOOD_STAIRS",
+    "CHEST",
+    "REDSTONE_WIRE",
+    "DIAMOND_ORE",
+    "DIAMOND_BLOCK",
+    "WORKBENCH",
+    "CROPS",
+    "SOIL",
+    "FURNACE",
+    "BURNING_FURNACE",
+    "SIGN_POST",
+    "WOODEN_DOOR",
+    "LADDER",
+    "RAILS",
+    "COBBLESTONE_STAIRS",
+    "WALL_SIGN",
+    "LEVER",
+    "STONE_PLATE",
+    "IRON_DOOR_BLOCK",
+    "WOOD_PLATE",
+    "REDSTONE_ORE",
+    "GLOWING_REDSTONE_ORE",
+    "REDSTONE_TORCH_OFF",
+    "REDSTONE_TORCH_ON",
+    "STONE_BUTTON",
+    "SNOW",
+    "ICE",
+    "SNOW_BLOCK",
+    "CACTUS",
+    "CLAY",
+    "SUGAR_CANE_BLOCK",
+    "JUKEBOX",
+    "FENCE",
+    "PUMPKIN",
+    "NETHERRACK",
+    "SOUL_SAND",
+    "GLOWSTONE",
+    "PORTAL",
+    "JACK_O_LANTERN",
+    "CAKE_BLOCK",
+    "DIODE_BLOCK_OFF",
+    "DIODE_BLOCK_ON",
+    "STAINED_GLASS",
+    "TRAP_DOOR",
+    "MONSTER_EGGS",
+    "SMOOTH_BRICK",
+    "HUGE_MUSHROOM_1",
+    "HUGE_MUSHROOM_2",
+    "IRON_FENCE",
+    "THIN_GLASS",
+    "MELON_BLOCK",
+    "PUMPKIN_STEM",
+    "MELON_STEM",
+    "VINE",
+    "FENCE_GATE",
+    "BRICK_STAIRS",
+    "SMOOTH_STAIRS",
+    "MYCEL",
+    "WATER_LILY",
+    "NETHER_BRICK",
+    "NETHER_FENCE",
+    "NETHER_BRICK_STAIRS",
+    "NETHER_WARTS",
+    "ENCHANTMENT_TABLE",
+    "BREWING_STAND",
+    "CAULDRON",
+    "ENDER_PORTAL",
+    "ENDER_PORTAL_FRAME",
+    "ENDER_STONE",
+    "DRAGON_EGG",
+    "REDSTONE_LAMP_OFF",
+    "REDSTONE_LAMP_ON",
+    "WOOD_DOUBLE_STEP",
+    "WOOD_STEP",
+    "COCOA",
+    "SANDSTONE_STAIRS",
+    "EMERALD_ORE",
+    "ENDER_CHEST",
+    "TRIPWIRE_HOOK",
+    "TRIPWIRE",
+    "EMERALD_BLOCK",
+    "SPRUCE_WOOD_STAIRS",
+    "BIRCH_WOOD_STAIRS",
+    "JUNGLE_WOOD_STAIRS",
+    "COMMAND",
+    "BEACON",
+    "COBBLE_WALL",
+    "FLOWER_POT",
+    "CARROT",
+    "POTATO",
+    "WOOD_BUTTON",
+    "SKULL",
+    "ANVIL",
+    "TRAPPED_CHEST",
+    "GOLD_PLATE",
+    "IRON_PLATE",
+    "REDSTONE_COMPARATOR_OFF",
+    "REDSTONE_COMPARATOR_ON",
+    "DAYLIGHT_DETECTOR",
+    "REDSTONE_BLOCK",
+    "QUARTZ_ORE",
+    "HOPPER",
+    "QUARTZ_BLOCK",
+    "QUARTZ_STAIRS",
+    "ACTIVATOR_RAIL",
+    "DROPPER",
+    "STAINED_CLAY",
+    "STAINED_GLASS_PANE",
+    "LEAVES_2",
+    "LOG_2",
+    "ACACIA_STAIRS",
+    "DARK_OAK_STAIRS",
+    "SLIME_BLOCK",
+    "BARRIER",
+    "IRON_TRAPDOOR",
+    "PRISMARINE",
+    "SEA_LANTERN",
+    "HAY_BLOCK",
+    "CARPET",
+    "HARD_CLAY",
+    "COAL_BLOCK",
+    "PACKED_ICE",
+    "DOUBLE_PLANT",
+    "STANDING_BANNER",
+    "WALL_BANNER",
+    "DAYLIGHT_DETECTOR_INVERTED",
+    "RED_SANDSTONE",
+    "RED_SANDSTONE_STAIRS",
+    "DOUBLE_STONE_SLAB2",
+    "STONE_SLAB2",
+    "SPRUCE_FENCE_GATE",
+    "BIRCH_FENCE_GATE",
+    "JUNGLE_FENCE_GATE",
+    "DARK_OAK_FENCE_GATE",
+    "ACACIA_FENCE_GATE",
+    "SPRUCE_FENCE",
+    "BIRCH_FENCE",
+    "JUNGLE_FENCE",
+    "DARK_OAK_FENCE",
+    "ACACIA_FENCE",
+    "SPRUCE_DOOR",
+    "BIRCH_DOOR",
+    "JUNGLE_DOOR",
+    "ACACIA_DOOR",
+    "DARK_OAK_DOOR",
+    "IRON_SPADE",
+    "IRON_PICKAXE",
+    "IRON_AXE",
+    "FLINT_AND_STEEL",
+    "APPLE",
+    "BOW",
+    "ARROW",
+    "COAL",
+    "DIAMOND",
+    "IRON_INGOT",
+    "GOLD_INGOT",
+    "IRON_SWORD",
+    "WOOD_SWORD",
+    "WOOD_SPADE",
+    "WOOD_PICKAXE",
+    "WOOD_AXE",
+    "STONE_SWORD",
+    "STONE_SPADE",
+    "STONE_PICKAXE",
+    "STONE_AXE",
+    "DIAMOND_SWORD",
+    "DIAMOND_SPADE",
+    "DIAMOND_PICKAXE",
+    "DIAMOND_AXE",
+    "STICK",
+    "BOWL",
+    "MUSHROOM_SOUP",
+    "GOLD_SWORD",
+    "GOLD_SPADE",
+    "GOLD_PICKAXE",
+    "GOLD_AXE",
+    "STRING",
+    "FEATHER",
+    "SULPHUR",
+    "WOOD_HOE",
+    "STONE_HOE",
+    "IRON_HOE",
+    "DIAMOND_HOE",
+    "GOLD_HOE",
+    "SEEDS",
+    "WHEAT",
+    "BREAD",
+    "LEATHER_HELMET",
+    "LEATHER_CHESTPLATE",
+    "LEATHER_LEGGINGS",
+    "LEATHER_BOOTS",
+    "CHAINMAIL_HELMET",
+    "CHAINMAIL_CHESTPLATE",
+    "CHAINMAIL_LEGGINGS",
+    "CHAINMAIL_BOOTS",
+    "IRON_HELMET",
+    "IRON_CHESTPLATE",
+    "IRON_LEGGINGS",
+    "IRON_BOOTS",
+    "DIAMOND_HELMET",
+    "DIAMOND_CHESTPLATE",
+    "DIAMOND_LEGGINGS",
+    "DIAMOND_BOOTS",
+    "GOLD_HELMET",
+    "GOLD_CHESTPLATE",
+    "GOLD_LEGGINGS",
+    "GOLD_BOOTS",
+    "FLINT",
+    "PORK",
+    "GRILLED_PORK",
+    "PAINTING",
+    "GOLDEN_APPLE",
+    "SIGN",
+    "WOOD_DOOR",
+    "BUCKET",
+    "WATER_BUCKET",
+    "LAVA_BUCKET",
+    "MINECART",
+    "SADDLE",
+    "IRON_DOOR",
+    "REDSTONE",
+    "SNOW_BALL",
+    "BOAT",
+    "LEATHER",
+    "MILK_BUCKET",
+    "CLAY_BRICK",
+    "CLAY_BALL",
+    "SUGAR_CANE",
+    "PAPER",
+    "BOOK",
+    "SLIME_BALL",
+    "STORAGE_MINECART",
+    "POWERED_MINECART",
+    "EGG",
+    "COMPASS",
+    "FISHING_ROD",
+    "WATCH",
+    "GLOWSTONE_DUST",
+    "RAW_FISH",
+    "COOKED_FISH",
+    "INK_SACK",
+    "BONE",
+    "SUGAR",
+    "CAKE",
+    "BED",
+    "DIODE",
+    "COOKIE",
+    "MAP",
+    "SHEARS",
+    "MELON",
+    "PUMPKIN_SEEDS",
+    "MELON_SEEDS",
+    "RAW_BEEF",
+    "COOKED_BEEF",
+    "RAW_CHICKEN",
+    "COOKED_CHICKEN",
+    "ROTTEN_FLESH",
+    "ENDER_PEARL",
+    "BLAZE_ROD",
+    "GHAST_TEAR",
+    "GOLD_NUGGET",
+    "NETHER_STALK",
+    "POTION",
+    "GLASS_BOTTLE",
+    "SPIDER_EYE",
+    "FERMENTED_SPIDER_EYE",
+    "BLAZE_POWDER",
+    "MAGMA_CREAM",
+    "BREWING_STAND_ITEM",
+    "CAULDRON_ITEM",
+    "EYE_OF_ENDER",
+    "SPECKLED_MELON",
+    "MONSTER_EGG",
+    "EXP_BOTTLE",
+    "FIREBALL",
+    "BOOK_AND_QUILL",
+    "WRITTEN_BOOK",
+    "EMERALD",
+    "ITEM_FRAME",
+    "FLOWER_POT_ITEM",
+    "CARROT_ITEM",
+    "POTATO_ITEM",
+    "BAKED_POTATO",
+    "POISONOUS_POTATO",
+    "EMPTY_MAP",
+    "GOLDEN_CARROT",
+    "SKULL_ITEM",
+    "CARROT_STICK",
+    "NETHER_STAR",
+    "PUMPKIN_PIE",
+    "FIREWORK",
+    "FIREWORK_CHARGE",
+    "ENCHANTED_BOOK",
+    "REDSTONE_COMPARATOR",
+    "NETHER_BRICK_ITEM",
+    "QUARTZ",
+    "EXPLOSIVE_MINECART",
+    "HOPPER_MINECART",
+    "PRISMARINE_SHARD",
+    "PRISMARINE_CRYSTALS",
+    "RABBIT",
+    "COOKED_RABBIT",
+    "RABBIT_STEW",
+    "RABBIT_FOOT",
+    "RABBIT_HIDE",
+    "ARMOR_STAND",
+    "IRON_BARDING",
+    "GOLD_BARDING",
+    "DIAMOND_BARDING",
+    "LEASH",
+    "NAME_TAG",
+    "COMMAND_MINECART",
+    "MUTTON",
+    "COOKED_MUTTON",
+    "BANNER",
+    "SPRUCE_DOOR_ITEM",
+    "BIRCH_DOOR_ITEM",
+    "JUNGLE_DOOR_ITEM",
+    "ACACIA_DOOR_ITEM",
+    "DARK_OAK_DOOR_ITEM",
+    "GOLD_RECORD",
+    "GREEN_RECORD",
+    "RECORD_3",
+    "RECORD_4",
+    "RECORD_5",
+    "RECORD_6",
+    "RECORD_7",
+    "RECORD_8",
+    "RECORD_9",
+    "RECORD_10",
+    "RECORD_11",
+    "RECORD_12"
+  ],
+  "sounds": [
+    "AMBIENCE_CAVE",
+    "AMBIENCE_RAIN",
+    "AMBIENCE_THUNDER",
+    "ANVIL_BREAK",
+    "ANVIL_LAND",
+    "ANVIL_USE",
+    "ARROW_HIT",
+    "BURP",
+    "CHEST_CLOSE",
+    "CHEST_OPEN",
+    "CLICK",
+    "DOOR_CLOSE",
+    "DOOR_OPEN",
+    "DRINK",
+    "EAT",
+    "EXPLODE",
+    "FALL_BIG",
+    "FALL_SMALL",
+    "FIRE",
+    "FIRE_IGNITE",
+    "FIZZ",
+    "FUSE",
+    "GLASS",
+    "HURT_FLESH",
+    "ITEM_BREAK",
+    "ITEM_PICKUP",
+    "LAVA",
+    "LAVA_POP",
+    "LEVEL_UP",
+    "MINECART_BASE",
+    "MINECART_INSIDE",
+    "NOTE_BASS",
+    "NOTE_PIANO",
+    "NOTE_BASS_DRUM",
+    "NOTE_STICKS",
+    "NOTE_BASS_GUITAR",
+    "NOTE_SNARE_DRUM",
+    "NOTE_PLING",
+    "ORB_PICKUP",
+    "PISTON_EXTEND",
+    "PISTON_RETRACT",
+    "PORTAL",
+    "PORTAL_TRAVEL",
+    "PORTAL_TRIGGER",
+    "SHOOT_ARROW",
+    "SPLASH",
+    "SPLASH2",
+    "STEP_GRASS",
+    "STEP_GRAVEL",
+    "STEP_LADDER",
+    "STEP_SAND",
+    "STEP_SNOW",
+    "STEP_STONE",
+    "STEP_WOOD",
+    "STEP_WOOL",
+    "SWIM",
+    "WATER",
+    "WOOD_CLICK",
+    "BAT_DEATH",
+    "BAT_HURT",
+    "BAT_IDLE",
+    "BAT_LOOP",
+    "BAT_TAKEOFF",
+    "BLAZE_BREATH",
+    "BLAZE_DEATH",
+    "BLAZE_HIT",
+    "CAT_HISS",
+    "CAT_HIT",
+    "CAT_MEOW",
+    "CAT_PURR",
+    "CAT_PURREOW",
+    "CHICKEN_IDLE",
+    "CHICKEN_HURT",
+    "CHICKEN_EGG_POP",
+    "CHICKEN_WALK",
+    "COW_IDLE",
+    "COW_HURT",
+    "COW_WALK",
+    "CREEPER_HISS",
+    "CREEPER_DEATH",
+    "ENDERDRAGON_DEATH",
+    "ENDERDRAGON_GROWL",
+    "ENDERDRAGON_HIT",
+    "ENDERDRAGON_WINGS",
+    "ENDERMAN_DEATH",
+    "ENDERMAN_HIT",
+    "ENDERMAN_IDLE",
+    "ENDERMAN_TELEPORT",
+    "ENDERMAN_SCREAM",
+    "ENDERMAN_STARE",
+    "GHAST_SCREAM",
+    "GHAST_SCREAM2",
+    "GHAST_CHARGE",
+    "GHAST_DEATH",
+    "GHAST_FIREBALL",
+    "GHAST_MOAN",
+    "IRONGOLEM_DEATH",
+    "IRONGOLEM_HIT",
+    "IRONGOLEM_THROW",
+    "IRONGOLEM_WALK",
+    "MAGMACUBE_WALK",
+    "MAGMACUBE_WALK2",
+    "MAGMACUBE_JUMP",
+    "PIG_IDLE",
+    "PIG_DEATH",
+    "PIG_WALK",
+    "SHEEP_IDLE",
+    "SHEEP_SHEAR",
+    "SHEEP_WALK",
+    "SILVERFISH_HIT",
+    "SILVERFISH_KILL",
+    "SILVERFISH_IDLE",
+    "SILVERFISH_WALK",
+    "SKELETON_IDLE",
+    "SKELETON_DEATH",
+    "SKELETON_HURT",
+    "SKELETON_WALK",
+    "SLIME_ATTACK",
+    "SLIME_WALK",
+    "SLIME_WALK2",
+    "SPIDER_IDLE",
+    "SPIDER_DEATH",
+    "SPIDER_WALK",
+    "WITHER_DEATH",
+    "WITHER_HURT",
+    "WITHER_IDLE",
+    "WITHER_SHOOT",
+    "WITHER_SPAWN",
+    "WOLF_BARK",
+    "WOLF_DEATH",
+    "WOLF_GROWL",
+    "WOLF_HOWL",
+    "WOLF_HURT",
+    "WOLF_PANT",
+    "WOLF_SHAKE",
+    "WOLF_WALK",
+    "WOLF_WHINE",
+    "ZOMBIE_METAL",
+    "ZOMBIE_WOOD",
+    "ZOMBIE_WOODBREAK",
+    "ZOMBIE_IDLE",
+    "ZOMBIE_DEATH",
+    "ZOMBIE_HURT",
+    "ZOMBIE_INFECT",
+    "ZOMBIE_UNFECT",
+    "ZOMBIE_REMEDY",
+    "ZOMBIE_WALK",
+    "ZOMBIE_PIG_IDLE",
+    "ZOMBIE_PIG_ANGRY",
+    "ZOMBIE_PIG_DEATH",
+    "ZOMBIE_PIG_HURT",
+    "DIG_WOOL",
+    "DIG_GRASS",
+    "DIG_GRAVEL",
+    "DIG_SAND",
+    "DIG_SNOW",
+    "DIG_STONE",
+    "DIG_WOOD",
+    "FIREWORK_BLAST",
+    "FIREWORK_BLAST2",
+    "FIREWORK_LARGE_BLAST",
+    "FIREWORK_LARGE_BLAST2",
+    "FIREWORK_TWINKLE",
+    "FIREWORK_TWINKLE2",
+    "FIREWORK_LAUNCH",
+    "SUCCESSFUL_HIT",
+    "HORSE_ANGRY",
+    "HORSE_ARMOR",
+    "HORSE_BREATHE",
+    "HORSE_DEATH",
+    "HORSE_GALLOP",
+    "HORSE_HIT",
+    "HORSE_IDLE",
+    "HORSE_JUMP",
+    "HORSE_LAND",
+    "HORSE_SADDLE",
+    "HORSE_SOFT",
+    "HORSE_WOOD",
+    "DONKEY_ANGRY",
+    "DONKEY_DEATH",
+    "DONKEY_HIT",
+    "DONKEY_IDLE",
+    "HORSE_SKELETON_DEATH",
+    "HORSE_SKELETON_HIT",
+    "HORSE_SKELETON_IDLE",
+    "HORSE_ZOMBIE_DEATH",
+    "HORSE_ZOMBIE_HIT",
+    "HORSE_ZOMBIE_IDLE",
+    "VILLAGER_DEATH",
+    "VILLAGER_HAGGLE",
+    "VILLAGER_HIT",
+    "VILLAGER_IDLE",
+    "VILLAGER_NO",
+    "VILLAGER_YES"
+  ],
+  "particles": [
+    "ASH",
+    "BARRIER",
+    "BLOCK_CRACK",
+    "BLOCK_DUST",
+    "BUBBLE_COLUMN_UP",
+    "BLOCK_MARKER",
+    "BUBBLE_POP",
+    "CAMPFIRE_COSY_SMOKE",
+    "CAMPFIRE_SIGNAL_SMOKE",
+    "CLOUD",
+    "COMPOSTER",
+    "CRIMSON_SPORE",
+    "CRIT",
+    "CRIT_MAGIC",
+    "CURRENT_DOWN",
+    "DAMAGE_INDICATOR",
+    "DOLPHIN",
+    "DRAGON_BREATH",
+    "DRIP_LAVA",
+    "DRIP_WATER",
+    "DRIPPING_DRIPSTONE_LAVA",
+    "DRIPPING_DRIPSTONE_WATER",
+    "DRIPPING_HONEY",
+    "DRIPPING_OBSIDIAN_TEAR",
+    "DUST_COLOR_TRANSITION",
+    "ELECTRIC_SPARK",
+    "ENCHANTMENT_TABLE",
+    "END_ROD",
+    "EXPLOSION_HUGE",
+    "EXPLOSION_LARGE",
+    "EXPLOSION_NORMAL",
+    "FALLING_DRIPSTONE_LAVA",
+    "FALLING_DRIPSTONE_WATER",
+    "FALLING_DUST",
+    "FALLING_HONEY",
+    "FALLING_NECTAR",
+    "FALLING_OBSIDIAN_TEAR",
+    "FALLING_SPORE_BLOSSOM",
+    "FIREWORKS_SPARK",
+    "FLAME",
+    "FLASH",
+    "FOOTSTEP",
+    "GLOW",
+    "GLOW_SQUID_INK",
+    "HEART",
+    "ITEM_CRACK",
+    "LANDING_HONEY",
+    "LANDING_OBSIDIAN_TEAR",
+    "LAVA",
+    "LIGHT",
+    "MOB_APPEARANCE",
+    "NAUTILUS",
+    "NOTE",
+    "PORTAL",
+    "REDSTONE",
+    "REVERSE_PORTAL",
+    "SCRAPE",
+    "SCULK_CHARGE",
+    "SCULK_CHARGE_POP",
+    "SCULK_SOUL",
+    "SHRIEK",
+    "SLIME",
+    "SMALL_FLAME",
+    "SMOKE_LARGE",
+    "SMOKE_NORMAL",
+    "SNEEZE",
+    "SNOWBALL",
+    "SNOWFLAKE",
+    "SNOW_SHOVEL",
+    "SONIC_BOOM",
+    "SOUL",
+    "SOUL_FIRE_FLAME",
+    "SPELL",
+    "SPELL_INSTANT",
+    "SPELL_MOB",
+    "SPELL_MOB_AMBIENT",
+    "SPELL_WITCH",
+    "SPIT",
+    "SPORE_BLOSSOM_AIR",
+    "SQUID_INK",
+    "SUSPENDED",
+    "SUSPENDED_DEPTH",
+    "SWEEP_ATTACK",
+    "TOTEM",
+    "TOWN_AURA",
+    "VIBRATION",
+    "VILLAGER_ANGRY",
+    "VILLAGER_HAPPY",
+    "WARPED_SPORE",
+    "WATER_BUBBLE",
+    "WATER_DROP",
+    "WATER_SPLASH",
+    "WATER_WAKE",
+    "WAX_OFF",
+    "WAX_ON",
+    "WHITE_ASH"
+  ],
+  "entities": [
+    "DROPPED_ITEM",
+    "EXPERIENCE_ORB",
+    "LEASH_HITCH",
+    "PAINTING",
+    "ARROW",
+    "SNOWBALL",
+    "FIREBALL",
+    "SMALL_FIREBALL",
+    "ENDER_PEARL",
+    "ENDER_SIGNAL",
+    "THROWN_EXP_BOTTLE",
+    "ITEM_FRAME",
+    "WITHER_SKULL",
+    "PRIMED_TNT",
+    "FALLING_BLOCK",
+    "FIREWORK",
+    "ARMOR_STAND",
+    "MINECART_COMMAND",
+    "BOAT",
+    "MINECART",
+    "MINECART_CHEST",
+    "MINECART_FURNACE",
+    "MINECART_TNT",
+    "MINECART_HOPPER",
+    "MINECART_MOB_SPAWNER",
+    "CREEPER",
+    "SKELETON",
+    "SPIDER",
+    "GIANT",
+    "ZOMBIE",
+    "SLIME",
+    "GHAST",
+    "PIG_ZOMBIE",
+    "ENDERMAN",
+    "CAVE_SPIDER",
+    "SILVERFISH",
+    "BLAZE",
+    "MAGMA_CUBE",
+    "ENDER_DRAGON",
+    "WITHER",
+    "BAT",
+    "WITCH",
+    "ENDERMITE",
+    "GUARDIAN",
+    "PIG",
+    "SHEEP",
+    "COW",
+    "CHICKEN",
+    "SQUID",
+    "WOLF",
+    "MUSHROOM_COW",
+    "SNOWMAN",
+    "OCELOT",
+    "IRON_GOLEM",
+    "HORSE",
+    "RABBIT",
+    "VILLAGER",
+    "ENDER_CRYSTAL",
+    "SPLASH_POTION",
+    "EGG",
+    "FISHING_HOOK",
+    "LIGHTNING",
+    "WEATHER",
+    "PLAYER",
+    "COMPLEX_PART",
+    "UNKNOWN"
+  ],
+  "blockActions": [
+    "LEFT_CLICK_BLOCK",
+    "RIGHT_CLICK_BLOCK",
+    "LEFT_CLICK_AIR",
+    "RIGHT_CLICK_AIR",
+    "PHYSICAL"
+  ],
+  "gamePhases": [
+    "LOBBY",
+    "STARTING",
+    "PLAYING",
+    "RESTARTING"
+  ],
+  "audienceTypes": [
+    "SELF",
+    "VICTIM",
+    "TEAM",
+    "ARENA",
+    "RADIUS",
+    "WORLD"
+  ],
+  "conversionTypes": [
+    "optional",
+    "string",
+    "boolean",
+    "number",
+    "uuid",
+    "player",
+    "location",
+    "list"
+  ],
+  "woodTypes": [
+    "OAK_PLANKS",
+    "SPRUCE_PLANKS",
+    "BIRCH_PLANKS",
+    "JUNGLE_PLANKS",
+    "ACACIA_PLANKS",
+    "DARK_OAK_PLANKS"
+  ],
+  "storageTypes": [
+    "sqlite",
+    "mysql",
+    "mariadb",
+    "postgresql",
+    "mongodb",
+    "redis"
+  ],
+  "blueprints": {
+    "expression": {
+      "kind": "expression",
+      "operators": {
+        "literal": {
+          "label": "Literal value",
+          "fields": [
+            {
+              "key": "literal",
+              "kind": "any",
+              "required": true
+            }
+          ],
+          "description": "A constant value returned as-is."
+        },
+        "ref": {
+          "label": "Reference",
+          "fields": [
+            {
+              "key": "ref",
+              "kind": "string",
+              "required": true
+            }
+          ],
+          "description": "Read a path such as locals.name from the available roots."
+        },
+        "call": {
+          "label": "Call method",
+          "fields": [
+            {
+              "key": "call",
+              "kind": "string",
+              "required": true,
+              "description": "Method name"
+            },
+            {
+              "key": "on",
+              "kind": "expression",
+              "default": "plugin",
+              "description": "Receiver expression; defaults to plugin root"
+            },
+            {
+              "key": "static",
+              "kind": "string",
+              "description": "Fully qualified class for a static call"
+            },
+            {
+              "key": "args",
+              "kind": "list-expression",
+              "description": "Argument list"
+            },
+            {
+              "key": "signature",
+              "kind": "list-string",
+              "description": "Optional parameter signature hint"
+            }
+          ]
+        },
+        "field": {
+          "label": "Field access",
+          "fields": [
+            {
+              "key": "field",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "key": "on",
+              "kind": "expression",
+              "default": "plugin"
+            },
+            {
+              "key": "static",
+              "kind": "string"
+            }
+          ]
+        },
+        "coalesce": {
+          "label": "Coalesce",
+          "fields": [
+            {
+              "key": "coalesce",
+              "kind": "list-expression",
+              "required": true
+            }
+          ]
+        },
+        "if": {
+          "label": "If / then / else",
+          "fields": [
+            {
+              "key": "if",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "then",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "else",
+              "kind": "expression"
+            }
+          ]
+        },
+        "and": {
+          "label": "And",
+          "fields": [
+            {
+              "key": "and",
+              "kind": "list-expression",
+              "required": true
+            }
+          ]
+        },
+        "or": {
+          "label": "Or",
+          "fields": [
+            {
+              "key": "or",
+              "kind": "list-expression",
+              "required": true
+            }
+          ]
+        },
+        "not": {
+          "label": "Not",
+          "fields": [
+            {
+              "key": "not",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "eq": {
+          "label": "Equals",
+          "fields": [
+            {
+              "key": "eq",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "ne": {
+          "label": "Not equals",
+          "fields": [
+            {
+              "key": "ne",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "gt": {
+          "label": "Greater than",
+          "fields": [
+            {
+              "key": "gt",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "gte": {
+          "label": "Greater or equal",
+          "fields": [
+            {
+              "key": "gte",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "lt": {
+          "label": "Less than",
+          "fields": [
+            {
+              "key": "lt",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "lte": {
+          "label": "Less or equal",
+          "fields": [
+            {
+              "key": "lte",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "add": {
+          "label": "Add",
+          "fields": [
+            {
+              "key": "add",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "subtract": {
+          "label": "Subtract",
+          "fields": [
+            {
+              "key": "subtract",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "multiply": {
+          "label": "Multiply",
+          "fields": [
+            {
+              "key": "multiply",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "divide": {
+          "label": "Divide",
+          "fields": [
+            {
+              "key": "divide",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "concat": {
+          "label": "Concatenate",
+          "fields": [
+            {
+              "key": "concat",
+              "kind": "list-expression"
+            }
+          ]
+        },
+        "lower": {
+          "label": "Lowercase",
+          "fields": [
+            {
+              "key": "lower",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "upper": {
+          "label": "Uppercase",
+          "fields": [
+            {
+              "key": "upper",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "contains": {
+          "label": "Contains",
+          "fields": [
+            {
+              "key": "contains",
+              "kind": "list-2"
+            }
+          ]
+        },
+        "size": {
+          "label": "Size",
+          "fields": [
+            {
+              "key": "size",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "first": {
+          "label": "First element",
+          "fields": [
+            {
+              "key": "first",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "map": {
+          "label": "Map",
+          "fields": [
+            {
+              "key": "map",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "as",
+              "kind": "string",
+              "default": "it"
+            },
+            {
+              "key": "do",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "filter": {
+          "label": "Filter",
+          "fields": [
+            {
+              "key": "filter",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "as",
+              "kind": "string",
+              "default": "it"
+            },
+            {
+              "key": "do",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "flatMap": {
+          "label": "Flat map",
+          "fields": [
+            {
+              "key": "flatMap",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "as",
+              "kind": "string",
+              "default": "it"
+            },
+            {
+              "key": "do",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "lookup": {
+          "label": "Lookup key",
+          "fields": [
+            {
+              "key": "lookup",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "key",
+              "kind": "expression",
+              "required": true
+            },
+            {
+              "key": "default",
+              "kind": "expression"
+            }
+          ]
+        },
+        "convert": {
+          "label": "Convert type",
+          "fields": [
+            {
+              "key": "convert",
+              "kind": "string",
+              "required": true,
+              "optionsKey": "conversionTypes"
+            },
+            {
+              "key": "value",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        },
+        "list": {
+          "label": "List",
+          "fields": [
+            {
+              "key": "list",
+              "kind": "list-expression",
+              "required": true
+            }
+          ]
+        },
+        "object": {
+          "label": "Object",
+          "fields": [
+            {
+              "key": "object",
+              "kind": "map-expression",
+              "required": true
+            }
+          ]
+        },
+        "sequence": {
+          "label": "Sequence (action)",
+          "fields": [
+            {
+              "key": "sequence",
+              "kind": "list-expression",
+              "required": true
+            }
+          ],
+          "actionOnly": true
+        },
+        "let": {
+          "label": "Let binding",
+          "fields": [
+            {
+              "key": "let",
+              "kind": "map-expression",
+              "required": true
+            },
+            {
+              "key": "do",
+              "kind": "expression",
+              "required": true
+            }
+          ]
+        }
+      },
+      "roots": [
+        "plugin",
+        "player",
+        "event",
+        "item",
+        "locals"
+      ]
+    },
+    "hook": {
+      "root": {
+        "kind": "object",
+        "label": "Hook profile",
+        "fields": [
+          {
+            "key": "id",
+            "kind": "string",
+            "required": true,
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+          },
+          {
+            "key": "plugin",
+            "kind": "string",
+            "required": true
+          },
+          {
+            "key": "version",
+            "kind": "string",
+            "default": "1.0"
+          },
+          {
+            "key": "author",
+            "kind": "string"
+          },
+          {
+            "key": "description",
+            "kind": "string"
+          },
+          {
+            "key": "roots",
+            "kind": "map-of",
+            "itemBlueprint": {
+              "kind": "object",
+              "label": "Custom root",
+              "fields": [
+                {
+                  "key": "service",
+                  "kind": "string",
+                  "description": "Fully qualified Bukkit service interface class"
+                },
+                {
+                  "key": "static",
+                  "kind": "string",
+                  "description": "Fully qualified class with static accessors"
+                }
+              ],
+              "oneOf": [
+                "service",
+                "static"
+              ]
+            }
+          },
+          {
+            "key": "capabilities",
+            "kind": "map-of",
+            "itemBlueprint": {
+              "kind": "expression",
+              "blueprint": "expression"
+            },
+            "optionsKey": "capabilities",
+            "labelKey": "name"
+          },
+          {
+            "key": "events",
+            "kind": "list-of",
+            "itemBlueprint": {
+              "kind": "object",
+              "label": "Event binding",
+              "fields": [
+                {
+                  "key": "class",
+                  "kind": "string",
+                  "required": true,
+                  "description": "Fully qualified Bukkit event class"
+                },
+                {
+                  "key": "priority",
+                  "kind": "enum",
+                  "optionsKey": "priorities",
+                  "default": "NORMAL"
+                },
+                {
+                  "key": "ignoreCancelled",
+                  "kind": "boolean"
+                },
+                {
+                  "key": "type",
+                  "kind": "enum",
+                  "optionsKey": "triggers",
+                  "description": "Single game trigger for this event"
+                },
+                {
+                  "key": "triggers",
+                  "kind": "list-enum",
+                  "optionsKey": "triggers",
+                  "description": "Multiple game triggers"
+                },
+                {
+                  "key": "when",
+                  "kind": "expression",
+                  "blueprint": "expression"
+                },
+                {
+                  "key": "player",
+                  "kind": "expression",
+                  "blueprint": "expression"
+                },
+                {
+                  "key": "participants",
+                  "kind": "expression",
+                  "blueprint": "expression"
+                },
+                {
+                  "key": "location",
+                  "kind": "expression",
+                  "blueprint": "expression"
+                },
+                {
+                  "key": "context",
+                  "kind": "map-of",
+                  "itemBlueprint": {
+                    "kind": "expression",
+                    "blueprint": "expression"
+                  }
+                },
+                {
+                  "key": "before",
+                  "kind": "list-of",
+                  "itemBlueprint": {
+                    "kind": "expression",
+                    "blueprint": "expression",
+                    "actionOnly": true
+                  }
+                },
+                {
+                  "key": "after",
+                  "kind": "list-of",
+                  "itemBlueprint": {
+                    "kind": "expression",
+                    "blueprint": "expression",
+                    "actionOnly": true
+                  }
+                },
+                {
+                  "key": "afterIf",
+                  "kind": "expression",
+                  "blueprint": "expression",
+                  "requiredWith": "after"
+                },
+                {
+                  "key": "wood",
+                  "kind": "object",
+                  "fields": [
+                    {
+                      "key": "item",
+                      "kind": "expression"
+                    },
+                    {
+                      "key": "apply",
+                      "kind": "expression",
+                      "actionOnly": true
+                    }
+                  ]
+                }
+              ],
+              "requiredOneOf": [
+                [
+                  "player",
+                  "participants"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "animation": {
+      "root": {
+        "kind": "object",
+        "fields": [
+          {
+            "key": "ref",
+            "kind": "string"
+          },
+          {
+            "key": "location",
+            "kind": "enum",
+            "optionsKey": "anchors",
+            "default": "MAIN"
+          },
+          {
+            "key": "anchor",
+            "kind": "enum",
+            "optionsKey": "anchors"
+          },
+          {
+            "key": "handlers",
+            "kind": "list-of",
+            "itemBlueprint": {
+              "kind": "animation-step"
+            }
+          }
+        ]
+      }
+    },
+    "animationStep": {
+      "kind": "animation-step",
+      "typeKey": "type",
+      "types": [
+        {
+          "name": "particle",
+          "fields": [
+            {
+              "key": "particle",
+              "kind": "any",
+              "default": "VILLAGER_HAPPY",
+              "label": "particle",
+              "optionsKey": "particles"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "speed",
+              "kind": "number",
+              "default": 1,
+              "label": "speed"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "particle-movement",
+          "fields": [
+            {
+              "key": "dust_color_r",
+              "kind": "integer",
+              "default": -1,
+              "label": "dust_color_r"
+            },
+            {
+              "key": "dust_color_g",
+              "kind": "integer",
+              "default": -1,
+              "label": "dust_color_g"
+            },
+            {
+              "key": "dust_color_b",
+              "kind": "integer",
+              "default": -1,
+              "label": "dust_color_b"
+            },
+            {
+              "key": "dust_size",
+              "kind": "number",
+              "default": 1,
+              "label": "dust_size"
+            },
+            {
+              "key": "particle",
+              "kind": "any",
+              "default": "REDSTONE",
+              "label": "particle",
+              "optionsKey": "particles"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "from_y",
+              "kind": "number",
+              "default": 0,
+              "label": "from_y"
+            },
+            {
+              "key": "to_y",
+              "kind": "number",
+              "default": 0,
+              "label": "to_y"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 20,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "particle-cone",
+          "fields": [
+            {
+              "key": "particle",
+              "kind": "any",
+              "default": "FLAME",
+              "label": "particle",
+              "optionsKey": "particles"
+            },
+            {
+              "key": "width",
+              "kind": "number",
+              "default": 1,
+              "label": "width"
+            },
+            {
+              "key": "particles-per-ring",
+              "kind": "integer",
+              "default": 5,
+              "label": "particles-per-ring"
+            },
+            {
+              "key": "height",
+              "kind": "number",
+              "default": 3,
+              "label": "height"
+            },
+            {
+              "key": "twists",
+              "kind": "integer",
+              "default": 1,
+              "label": "twists"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "aim-at-related",
+              "kind": "boolean",
+              "default": null,
+              "label": "aim-at-related"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "particle-geometry",
+          "fields": [
+            {
+              "key": "shape",
+              "kind": "any",
+              "default": "RING",
+              "label": "shape"
+            },
+            {
+              "key": "color",
+              "kind": "any",
+              "default": null,
+              "label": "color"
+            },
+            {
+              "key": "particle",
+              "kind": "any",
+              "default": "REDSTONE",
+              "label": "particle",
+              "optionsKey": "particles"
+            },
+            {
+              "key": "points",
+              "kind": "integer",
+              "default": 24,
+              "label": "points"
+            },
+            {
+              "key": "radius",
+              "kind": "number",
+              "default": null,
+              "label": "radius"
+            },
+            {
+              "key": "height",
+              "kind": "number",
+              "default": null,
+              "label": "height"
+            },
+            {
+              "key": "turns",
+              "kind": "number",
+              "default": null,
+              "label": "turns"
+            },
+            {
+              "key": "sides",
+              "kind": "integer",
+              "default": 5,
+              "label": "sides"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": null,
+              "label": "offset_y"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "place-block",
+          "fields": [
+            {
+              "key": "material",
+              "kind": "any",
+              "default": "",
+              "label": "material",
+              "optionsKey": "materials"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "display-hologram",
+          "fields": [
+            {
+              "key": "lines",
+              "kind": "any",
+              "default": null,
+              "label": "lines"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "simple-entity",
+          "fields": [
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "radius_x",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_x"
+            },
+            {
+              "key": "radius_y",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_y"
+            },
+            {
+              "key": "radius_z",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_z"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "away-from-main",
+              "kind": "boolean",
+              "default": null,
+              "label": "away-from-main"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "textures",
+              "kind": "any",
+              "default": null,
+              "label": "textures"
+            },
+            {
+              "key": "velocity_x",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_x"
+            },
+            {
+              "key": "velocity_y",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_y"
+            },
+            {
+              "key": "velocity_z",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_z"
+            },
+            {
+              "key": "material",
+              "kind": "any",
+              "default": null,
+              "label": "material",
+              "optionsKey": "materials"
+            },
+            {
+              "key": "entity",
+              "kind": "any",
+              "default": null,
+              "label": "entity",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "entity-explosion",
+          "fields": [
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 10,
+              "label": "count"
+            },
+            {
+              "key": "radius_x",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_x"
+            },
+            {
+              "key": "radius_y",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_y"
+            },
+            {
+              "key": "radius_z",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_z"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "away-from-main",
+              "kind": "boolean",
+              "default": null,
+              "label": "away-from-main"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "textures",
+              "kind": "any",
+              "default": null,
+              "label": "textures"
+            },
+            {
+              "key": "velocity_x",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_x"
+            },
+            {
+              "key": "velocity_y",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_y"
+            },
+            {
+              "key": "velocity_z",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_z"
+            },
+            {
+              "key": "material",
+              "kind": "any",
+              "default": null,
+              "label": "material",
+              "optionsKey": "materials"
+            },
+            {
+              "key": "entity",
+              "kind": "any",
+              "default": null,
+              "label": "entity",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "entity-flying",
+          "fields": [
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "radius_x",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_x"
+            },
+            {
+              "key": "radius_y",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_y"
+            },
+            {
+              "key": "radius_z",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_z"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 30,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "away-from-main",
+              "kind": "boolean",
+              "default": null,
+              "label": "away-from-main"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "textures",
+              "kind": "any",
+              "default": null,
+              "label": "textures"
+            },
+            {
+              "key": "velocity_x",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_x"
+            },
+            {
+              "key": "velocity_y",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_y"
+            },
+            {
+              "key": "velocity_z",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_z"
+            },
+            {
+              "key": "material",
+              "kind": "any",
+              "default": null,
+              "label": "material",
+              "optionsKey": "materials"
+            },
+            {
+              "key": "entity",
+              "kind": "any",
+              "default": null,
+              "label": "entity",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "flying-head",
+          "fields": [
+            {
+              "key": "texture",
+              "kind": "any",
+              "default": null,
+              "label": "texture"
+            },
+            {
+              "key": "owner",
+              "kind": "any",
+              "default": null,
+              "label": "owner"
+            },
+            {
+              "key": "velocity_x",
+              "kind": "number",
+              "default": 0,
+              "label": "velocity_x"
+            },
+            {
+              "key": "velocity_y",
+              "kind": "number",
+              "default": 0.5,
+              "label": "velocity_y"
+            },
+            {
+              "key": "velocity_z",
+              "kind": "number",
+              "default": 0,
+              "label": "velocity_z"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 30,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "yaw-per-tick",
+              "kind": "number",
+              "default": 0,
+              "label": "yaw-per-tick"
+            },
+            {
+              "key": "trail-particle",
+              "kind": "any",
+              "default": null,
+              "label": "trail-particle"
+            },
+            {
+              "key": "trail-particle-count",
+              "kind": "integer",
+              "default": 1,
+              "label": "trail-particle-count"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "particle-text",
+          "fields": [
+            {
+              "key": "text",
+              "kind": "any",
+              "default": "",
+              "label": "text"
+            },
+            {
+              "key": "particle",
+              "kind": "any",
+              "default": "FIREWORKS_SPARK",
+              "label": "particle",
+              "optionsKey": "particles"
+            },
+            {
+              "key": "size",
+              "kind": "integer",
+              "default": 5,
+              "label": "size"
+            },
+            {
+              "key": "density",
+              "kind": "number",
+              "default": 0.15,
+              "label": "density"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "firework",
+          "fields": [
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 1,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "detonate-ticks",
+              "kind": "integer",
+              "default": 0,
+              "label": "detonate-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "world-time",
+          "fields": [
+            {
+              "key": "time",
+              "kind": "integer",
+              "default": 6000,
+              "label": "time"
+            },
+            {
+              "key": "relative",
+              "kind": "boolean",
+              "default": null,
+              "label": "relative"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "world-weather",
+          "fields": [
+            {
+              "key": "weather",
+              "kind": "any",
+              "default": "CLEAR",
+              "label": "weather"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "ride-entity",
+          "fields": [
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": "",
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "falling-block",
+          "fields": [
+            {
+              "key": "material",
+              "kind": "any",
+              "default": "ANVIL",
+              "label": "material",
+              "optionsKey": "materials"
+            },
+            {
+              "key": "data",
+              "kind": "integer",
+              "default": 0,
+              "label": "data"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "radius_x",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_x"
+            },
+            {
+              "key": "radius_y",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_y"
+            },
+            {
+              "key": "radius_z",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_z"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "velocity_x",
+              "kind": "number",
+              "default": 0,
+              "label": "velocity_x"
+            },
+            {
+              "key": "velocity_y",
+              "kind": "number",
+              "default": 0,
+              "label": "velocity_y"
+            },
+            {
+              "key": "velocity_z",
+              "kind": "number",
+              "default": 0,
+              "label": "velocity_z"
+            },
+            {
+              "key": "drop-items",
+              "kind": "boolean",
+              "default": null,
+              "label": "drop-items"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "guided-entity",
+          "fields": [
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "target",
+              "kind": "any",
+              "default": null,
+              "label": "target"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "radius",
+              "kind": "number",
+              "default": 0,
+              "label": "radius"
+            },
+            {
+              "key": "speed",
+              "kind": "number",
+              "default": 0.3,
+              "label": "speed"
+            },
+            {
+              "key": "stop-distance",
+              "kind": "number",
+              "default": 1,
+              "label": "stop-distance"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "passenger-chain",
+          "fields": [
+            {
+              "key": "entity_types",
+              "kind": "any",
+              "default": null,
+              "label": "entity_types"
+            },
+            {
+              "key": "mount-main-player",
+              "kind": "boolean",
+              "default": null,
+              "label": "mount-main-player"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "player-action",
+          "fields": [
+            {
+              "key": "actions",
+              "kind": "any",
+              "default": null,
+              "label": "actions"
+            },
+            {
+              "key": "action",
+              "kind": "any",
+              "default": null,
+              "label": "action",
+              "optionsKey": "blockActions"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 200,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "cooldown-ticks",
+              "kind": "integer",
+              "default": 0,
+              "label": "cooldown-ticks"
+            },
+            {
+              "key": "cancel-event",
+              "kind": "boolean",
+              "default": null,
+              "label": "cancel-event"
+            }
+          ],
+          "children": [
+            {
+              "key": "step",
+              "kind": "animation-step"
+            }
+          ]
+        },
+        {
+          "name": "entity-hit",
+          "fields": [
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 200,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "cooldown-ticks",
+              "kind": "integer",
+              "default": 5,
+              "label": "cooldown-ticks"
+            },
+            {
+              "key": "max-triggers",
+              "kind": "integer",
+              "default": 8,
+              "label": "max-triggers"
+            },
+            {
+              "key": "owner-only",
+              "kind": "boolean",
+              "default": null,
+              "label": "owner-only"
+            },
+            {
+              "key": "cancel-damage",
+              "kind": "boolean",
+              "default": null,
+              "label": "cancel-damage"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": [
+            {
+              "key": "step",
+              "kind": "animation-step"
+            }
+          ]
+        },
+        {
+          "name": "block-wave",
+          "fields": [
+            {
+              "key": "materials",
+              "kind": "any",
+              "default": null,
+              "label": "materials"
+            },
+            {
+              "key": "excluded-materials",
+              "kind": "any",
+              "default": null,
+              "label": "excluded-materials"
+            },
+            {
+              "key": "radius",
+              "kind": "integer",
+              "default": 5,
+              "label": "radius"
+            },
+            {
+              "key": "interval-ticks",
+              "kind": "integer",
+              "default": 5,
+              "label": "interval-ticks"
+            },
+            {
+              "key": "hold-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "hold-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "projectile-launch",
+          "fields": [
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "speed",
+              "kind": "number",
+              "default": 3,
+              "label": "speed"
+            },
+            {
+              "key": "spread",
+              "kind": "number",
+              "default": 0,
+              "label": "spread"
+            },
+            {
+              "key": "incendiary",
+              "kind": "boolean",
+              "default": null,
+              "label": "incendiary"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "projectile-impact",
+          "fields": [
+            {
+              "key": "source",
+              "kind": "any",
+              "default": null,
+              "label": "source"
+            },
+            {
+              "key": "target",
+              "kind": "any",
+              "default": null,
+              "label": "target"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "speed",
+              "kind": "number",
+              "default": null,
+              "label": "speed"
+            },
+            {
+              "key": "spread",
+              "kind": "number",
+              "default": null,
+              "label": "spread"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "source-offset_x",
+              "kind": "number",
+              "default": null,
+              "label": "source-offset_x"
+            },
+            {
+              "key": "source-offset_y",
+              "kind": "number",
+              "default": null,
+              "label": "source-offset_y"
+            },
+            {
+              "key": "source-offset_z",
+              "kind": "number",
+              "default": null,
+              "label": "source-offset_z"
+            },
+            {
+              "key": "target-offset_x",
+              "kind": "number",
+              "default": null,
+              "label": "target-offset_x"
+            },
+            {
+              "key": "target-offset_y",
+              "kind": "number",
+              "default": null,
+              "label": "target-offset_y"
+            },
+            {
+              "key": "target-offset_z",
+              "kind": "number",
+              "default": null,
+              "label": "target-offset_z"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": [
+            {
+              "key": "on-impact",
+              "kind": "animation-step"
+            }
+          ]
+        },
+        {
+          "name": "safe-explosion",
+          "fields": [
+            {
+              "key": "huge",
+              "kind": "boolean",
+              "default": null,
+              "label": "huge"
+            },
+            {
+              "key": "volume",
+              "kind": "number",
+              "default": null,
+              "label": "volume"
+            },
+            {
+              "key": "pitch",
+              "kind": "number",
+              "default": null,
+              "label": "pitch"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": null,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": null,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": null,
+              "label": "offset_z"
+            },
+            {
+              "key": "break-material",
+              "kind": "string",
+              "default": null,
+              "label": "break-material"
+            },
+            {
+              "key": "sound",
+              "kind": "string",
+              "default": null,
+              "label": "sound",
+              "optionsKey": "sounds"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "steered-mount",
+          "fields": [
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "speed",
+              "kind": "number",
+              "default": 0.5,
+              "label": "speed"
+            },
+            {
+              "key": "vertical-multiplier",
+              "kind": "number",
+              "default": 1,
+              "label": "vertical-multiplier"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 200,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "temporary-items",
+          "fields": [
+            {
+              "key": "material",
+              "kind": "any",
+              "default": "STICK",
+              "label": "material",
+              "optionsKey": "materials"
+            },
+            {
+              "key": "data",
+              "kind": "integer",
+              "default": 0,
+              "label": "data"
+            },
+            {
+              "key": "display-name",
+              "kind": "any",
+              "default": null,
+              "label": "display-name"
+            },
+            {
+              "key": "slot",
+              "kind": "integer",
+              "default": -1,
+              "label": "slot"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 200,
+              "label": "duration-ticks"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "configured-entity",
+          "fields": [
+            {
+              "key": "helmet-material",
+              "kind": "any",
+              "default": null,
+              "label": "helmet-material"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "helmet-texture",
+              "kind": "any",
+              "default": null,
+              "label": "helmet-texture"
+            },
+            {
+              "key": "custom-name",
+              "kind": "any",
+              "default": null,
+              "label": "custom-name"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "baby",
+              "kind": "boolean",
+              "default": null,
+              "label": "baby"
+            },
+            {
+              "key": "tamed",
+              "kind": "boolean",
+              "default": null,
+              "label": "tamed"
+            },
+            {
+              "key": "saddled",
+              "kind": "boolean",
+              "default": null,
+              "label": "saddled"
+            },
+            {
+              "key": "invisible",
+              "kind": "boolean",
+              "default": null,
+              "label": "invisible"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "entity-scene",
+          "fields": [
+            {
+              "key": "entities",
+              "kind": "any",
+              "default": null,
+              "label": "entities"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": null,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": null,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": null,
+              "label": "offset_z"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "mount-main-player",
+              "kind": "boolean",
+              "default": null,
+              "label": "mount-main-player"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "stack_entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "stack_entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "velocity",
+              "kind": "any",
+              "default": null,
+              "label": "velocity"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "stack_size",
+              "kind": "integer",
+              "default": 1,
+              "label": "stack_size"
+            },
+            {
+              "key": "velocity_x",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_x"
+            },
+            {
+              "key": "velocity_y",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_y"
+            },
+            {
+              "key": "velocity_z",
+              "kind": "number",
+              "default": null,
+              "label": "velocity_z"
+            },
+            {
+              "key": "fire-ticks",
+              "kind": "integer",
+              "default": 0,
+              "label": "fire-ticks"
+            },
+            {
+              "key": "fuse-ticks",
+              "kind": "integer",
+              "default": -1,
+              "label": "fuse-ticks"
+            },
+            {
+              "key": "baby",
+              "kind": "boolean",
+              "default": null,
+              "label": "baby"
+            },
+            {
+              "key": "stack_baby",
+              "kind": "boolean",
+              "default": null,
+              "label": "stack_baby"
+            },
+            {
+              "key": "invisible",
+              "kind": "boolean",
+              "default": null,
+              "label": "invisible"
+            },
+            {
+              "key": "stack_invisible",
+              "kind": "boolean",
+              "default": null,
+              "label": "stack_invisible"
+            },
+            {
+              "key": "ai",
+              "kind": "boolean",
+              "default": null,
+              "label": "ai"
+            },
+            {
+              "key": "gravity",
+              "kind": "boolean",
+              "default": null,
+              "label": "gravity"
+            },
+            {
+              "key": "tamed",
+              "kind": "boolean",
+              "default": null,
+              "label": "tamed"
+            },
+            {
+              "key": "saddled",
+              "kind": "boolean",
+              "default": null,
+              "label": "saddled"
+            },
+            {
+              "key": "powered",
+              "kind": "boolean",
+              "default": null,
+              "label": "powered"
+            },
+            {
+              "key": "helmet-material",
+              "kind": "string",
+              "default": null,
+              "label": "helmet-material"
+            },
+            {
+              "key": "helmet-texture",
+              "kind": "string",
+              "default": null,
+              "label": "helmet-texture"
+            },
+            {
+              "key": "main-hand-material",
+              "kind": "string",
+              "default": null,
+              "label": "main-hand-material"
+            },
+            {
+              "key": "custom-name",
+              "kind": "string",
+              "default": null,
+              "label": "custom-name"
+            },
+            {
+              "key": "dye-color",
+              "kind": "string",
+              "default": null,
+              "label": "dye-color"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "armor-stand",
+          "fields": [
+            {
+              "key": "small",
+              "kind": "boolean",
+              "default": null,
+              "label": "small"
+            },
+            {
+              "key": "arms",
+              "kind": "boolean",
+              "default": null,
+              "label": "arms"
+            },
+            {
+              "key": "base-plate",
+              "kind": "boolean",
+              "default": null,
+              "label": "base-plate"
+            },
+            {
+              "key": "invisible",
+              "kind": "boolean",
+              "default": null,
+              "label": "invisible"
+            },
+            {
+              "key": "head-pose",
+              "kind": "any",
+              "default": null,
+              "label": "head-pose"
+            },
+            {
+              "key": "body-pose",
+              "kind": "any",
+              "default": null,
+              "label": "body-pose"
+            },
+            {
+              "key": "left-arm-pose",
+              "kind": "any",
+              "default": null,
+              "label": "left-arm-pose"
+            },
+            {
+              "key": "right-arm-pose",
+              "kind": "any",
+              "default": null,
+              "label": "right-arm-pose"
+            },
+            {
+              "key": "offset_x",
+              "kind": "number",
+              "default": null,
+              "label": "offset_x"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": null,
+              "label": "offset_y"
+            },
+            {
+              "key": "offset_z",
+              "kind": "number",
+              "default": null,
+              "label": "offset_z"
+            },
+            {
+              "key": "rise-per-tick",
+              "kind": "number",
+              "default": null,
+              "label": "rise-per-tick"
+            },
+            {
+              "key": "yaw-per-tick",
+              "kind": "number",
+              "default": null,
+              "label": "yaw-per-tick"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "helmet-material",
+              "kind": "string",
+              "default": null,
+              "label": "helmet-material"
+            },
+            {
+              "key": "helmet-texture",
+              "kind": "string",
+              "default": null,
+              "label": "helmet-texture"
+            },
+            {
+              "key": "main-hand-material",
+              "kind": "string",
+              "default": null,
+              "label": "main-hand-material"
+            },
+            {
+              "key": "custom-name",
+              "kind": "string",
+              "default": null,
+              "label": "custom-name"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "orbit-entity",
+          "fields": [
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 4,
+              "label": "count"
+            },
+            {
+              "key": "radius",
+              "kind": "number",
+              "default": 2,
+              "label": "radius"
+            },
+            {
+              "key": "height",
+              "kind": "number",
+              "default": 1,
+              "label": "height"
+            },
+            {
+              "key": "degrees-per-tick",
+              "kind": "number",
+              "default": 5,
+              "label": "degrees-per-tick"
+            },
+            {
+              "key": "bob-amplitude",
+              "kind": "number",
+              "default": 0,
+              "label": "bob-amplitude"
+            },
+            {
+              "key": "bob-cycles",
+              "kind": "number",
+              "default": 0,
+              "label": "bob-cycles"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "player-motion",
+          "fields": [
+            {
+              "key": "mode",
+              "kind": "any",
+              "default": "ABSOLUTE",
+              "label": "mode"
+            },
+            {
+              "key": "target",
+              "kind": "any",
+              "default": null,
+              "label": "target"
+            },
+            {
+              "key": "x",
+              "kind": "number",
+              "default": 0,
+              "label": "x"
+            },
+            {
+              "key": "y",
+              "kind": "number",
+              "default": 0,
+              "label": "y"
+            },
+            {
+              "key": "z",
+              "kind": "number",
+              "default": 0,
+              "label": "z"
+            },
+            {
+              "key": "speed",
+              "kind": "number",
+              "default": 1,
+              "label": "speed"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "firework-burst",
+          "fields": [
+            {
+              "key": "effect-type",
+              "kind": "any",
+              "default": "BALL",
+              "label": "effect-type"
+            },
+            {
+              "key": "colors",
+              "kind": "any",
+              "default": null,
+              "label": "colors"
+            },
+            {
+              "key": "fade-colors",
+              "kind": "any",
+              "default": null,
+              "label": "fade-colors"
+            },
+            {
+              "key": "flicker",
+              "kind": "boolean",
+              "default": null,
+              "label": "flicker"
+            },
+            {
+              "key": "trail",
+              "kind": "boolean",
+              "default": null,
+              "label": "trail"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "power",
+              "kind": "integer",
+              "default": 0,
+              "label": "power"
+            },
+            {
+              "key": "radius_x",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_x"
+            },
+            {
+              "key": "radius_y",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_y"
+            },
+            {
+              "key": "radius_z",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_z"
+            },
+            {
+              "key": "detonate-ticks",
+              "kind": "integer",
+              "default": 0,
+              "label": "detonate-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "lightning",
+          "fields": [
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 1,
+              "label": "count"
+            },
+            {
+              "key": "radius_x",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_x"
+            },
+            {
+              "key": "radius_z",
+              "kind": "number",
+              "default": 0,
+              "label": "radius_z"
+            },
+            {
+              "key": "offset_y",
+              "kind": "number",
+              "default": 0,
+              "label": "offset_y"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "radial-impulse",
+          "fields": [
+            {
+              "key": "radius",
+              "kind": "number",
+              "default": 5,
+              "label": "radius"
+            },
+            {
+              "key": "horizontal-force",
+              "kind": "number",
+              "default": 1,
+              "label": "horizontal-force"
+            },
+            {
+              "key": "vertical-force",
+              "kind": "number",
+              "default": 0.5,
+              "label": "vertical-force"
+            },
+            {
+              "key": "inward",
+              "kind": "boolean",
+              "default": null,
+              "label": "inward"
+            },
+            {
+              "key": "include-players",
+              "kind": "boolean",
+              "default": null,
+              "label": "include-players"
+            },
+            {
+              "key": "include-main-player",
+              "kind": "boolean",
+              "default": null,
+              "label": "include-main-player"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "entity-path",
+          "fields": [
+            {
+              "key": "waypoints",
+              "kind": "any",
+              "default": null,
+              "label": "waypoints"
+            },
+            {
+              "key": "entity_type",
+              "kind": "any",
+              "default": null,
+              "label": "entity_type",
+              "optionsKey": "entities"
+            },
+            {
+              "key": "segment-ticks",
+              "kind": "integer",
+              "default": 10,
+              "label": "segment-ticks"
+            },
+            {
+              "key": "loops",
+              "kind": "integer",
+              "default": 1,
+              "label": "loops"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "guardian-beam",
+          "fields": [
+            {
+              "key": "source",
+              "kind": "any",
+              "default": null,
+              "label": "source"
+            },
+            {
+              "key": "target",
+              "kind": "any",
+              "default": null,
+              "label": "target"
+            },
+            {
+              "key": "source-offset-y",
+              "kind": "number",
+              "default": 0,
+              "label": "source-offset-y"
+            },
+            {
+              "key": "target-offset-y",
+              "kind": "number",
+              "default": 0,
+              "label": "target-offset-y"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 60,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "blocks-virus",
+          "fields": [
+            {
+              "key": "materials",
+              "kind": "any",
+              "default": null,
+              "label": "materials"
+            },
+            {
+              "key": "radius",
+              "kind": "integer",
+              "default": 2,
+              "label": "radius"
+            },
+            {
+              "key": "count",
+              "kind": "integer",
+              "default": 20,
+              "label": "count"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 100,
+              "label": "duration-ticks"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "repeat",
+          "fields": [
+            {
+              "key": "rate-per-second",
+              "kind": "number",
+              "default": 1,
+              "label": "rate-per-second"
+            },
+            {
+              "key": "duration-ticks",
+              "kind": "integer",
+              "default": 20,
+              "label": "duration-ticks"
+            }
+          ],
+          "children": [
+            {
+              "key": "step",
+              "kind": "animation-step"
+            }
+          ]
+        },
+        {
+          "name": "colored-dust",
+          "fields": [
+            {
+              "key": "r",
+              "kind": "integer",
+              "default": 0,
+              "label": "r"
+            },
+            {
+              "key": "g",
+              "kind": "integer",
+              "default": 0,
+              "label": "g"
+            },
+            {
+              "key": "b",
+              "kind": "integer",
+              "default": 0,
+              "label": "b"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "sound",
+          "fields": [
+            {
+              "key": "sound",
+              "kind": "any",
+              "default": "ENTITY_PLAYER_LEVELUP",
+              "label": "sound",
+              "optionsKey": "sounds"
+            },
+            {
+              "key": "volume",
+              "kind": "number",
+              "default": 1,
+              "label": "volume"
+            },
+            {
+              "key": "pitch",
+              "kind": "number",
+              "default": 1,
+              "label": "pitch"
+            },
+            {
+              "key": "location",
+              "kind": "string",
+              "default": "MAIN",
+              "label": "location",
+              "optionsKey": "anchors"
+            },
+            {
+              "key": "anchor",
+              "kind": "string",
+              "default": null,
+              "label": "anchor",
+              "optionsKey": "anchors"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "delay",
+          "fields": [
+            {
+              "key": "ticks",
+              "kind": "integer",
+              "default": 20,
+              "label": "ticks"
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "sequence",
+          "fields": [],
+          "children": [
+            {
+              "key": "steps",
+              "kind": "list-of",
+              "itemBlueprint": {
+                "kind": "animation-step"
+              },
+              "label": "steps"
+            }
+          ]
+        },
+        {
+          "name": "parallel",
+          "fields": [],
+          "children": [
+            {
+              "key": "steps",
+              "kind": "list-of",
+              "itemBlueprint": {
+                "kind": "animation-step"
+              },
+              "label": "steps"
+            }
+          ]
+        },
+        {
+          "name": "random-of",
+          "fields": [],
+          "children": [
+            {
+              "key": "options",
+              "kind": "list-of",
+              "itemBlueprint": {
+                "kind": "animation-step"
+              },
+              "label": "options"
+            }
+          ]
+        },
+        {
+          "name": "condition",
+          "fields": [
+            {
+              "key": "variable",
+              "kind": "any",
+              "default": "true",
+              "label": "variable"
+            },
+            {
+              "key": "equals",
+              "kind": "any",
+              "default": null,
+              "label": "equals"
+            },
+            {
+              "key": "then.type",
+              "kind": "any",
+              "default": "particle",
+              "label": "then.type"
+            }
+          ],
+          "children": [
+            {
+              "key": "then",
+              "kind": "animation-step"
+            }
+          ]
+        },
+        {
+          "name": "emit-to",
+          "fields": [
+            {
+              "key": "audience",
+              "kind": "any",
+              "default": "SELF",
+              "label": "audience",
+              "optionsKey": "audienceTypes"
+            },
+            {
+              "key": "effect.type",
+              "kind": "any",
+              "default": "particle",
+              "label": "effect.type"
+            },
+            {
+              "key": "radius",
+              "kind": "number",
+              "default": 50,
+              "label": "radius"
+            }
+          ],
+          "children": [
+            {
+              "key": "effect",
+              "kind": "animation-step"
+            }
+          ]
+        }
+      ]
+    },
+    "cosmetic": {
+      "root": {
+        "kind": "object",
+        "label": "Cosmetic",
+        "fields": [
+          {
+            "key": "id",
+            "kind": "integer",
+            "required": true,
+            "min": 0
+          },
+          {
+            "key": "display_name",
+            "kind": "string",
+            "required": true
+          },
+          {
+            "key": "description",
+            "kind": "list-string"
+          },
+          {
+            "key": "price",
+            "kind": "integer",
+            "default": 0,
+            "min": 0
+          },
+          {
+            "key": "group",
+            "kind": "string"
+          },
+          {
+            "key": "required_currency",
+            "kind": "string",
+            "default": "coins"
+          },
+          {
+            "key": "rarity",
+            "kind": "enum",
+            "optionsKey": "rarities",
+            "default": "COMMON"
+          },
+          {
+            "key": "buyable",
+            "kind": "boolean",
+            "default": true
+          },
+          {
+            "key": "enabled",
+            "kind": "boolean",
+            "default": true
+          },
+          {
+            "key": "sort_weight",
+            "kind": "integer",
+            "default": 0
+          },
+          {
+            "key": "permission",
+            "kind": "string"
+          },
+          {
+            "key": "icon",
+            "kind": "object",
+            "label": "Icon",
+            "fields": [
+              {
+                "key": "material",
+                "kind": "enum",
+                "optionsKey": "materials"
+              },
+              {
+                "key": "texture",
+                "kind": "string"
+              },
+              {
+                "key": "data",
+                "kind": "integer",
+                "min": 0,
+                "default": 0
+              },
+              {
+                "key": "amount",
+                "kind": "integer",
+                "min": 1,
+                "max": 64,
+                "default": 1
+              },
+              {
+                "key": "damage",
+                "kind": "integer",
+                "min": 0,
+                "default": 0
+              }
+            ],
+            "requiredOneOf": [
+              [
+                "material",
+                "texture"
+              ]
+            ]
+          },
+          {
+            "key": "animations",
+            "kind": "object",
+            "fields": [
+              {
+                "key": "handler",
+                "kind": "enum",
+                "options": [
+                  "YAML",
+                  "BUILT_IN"
+                ],
+                "default": "YAML"
+              },
+              {
+                "key": "class",
+                "kind": "string"
+              },
+              {
+                "key": "max-duration-ticks",
+                "kind": "integer",
+                "default": 0
+              },
+              {
+                "key": "ref",
+                "kind": "string"
+              },
+              {
+                "key": "location",
+                "kind": "enum",
+                "optionsKey": "anchors",
+                "default": "MAIN"
+              },
+              {
+                "key": "anchor",
+                "kind": "enum",
+                "optionsKey": "anchors"
+              },
+              {
+                "key": "handlers",
+                "kind": "list-of",
+                "itemBlueprint": {
+                  "kind": "animation-step"
+                }
+              }
+            ]
+          },
+          {
+            "key": "trail",
+            "kind": "list-of",
+            "itemBlueprint": {
+              "kind": "trail-component"
+            }
+          },
+          {
+            "key": "shopkeeper",
+            "kind": "any"
+          },
+          {
+            "key": "image",
+            "kind": "string",
+            "categoryFields": [
+              "spray",
+              "glyph",
+              "projectile_trail"
+            ]
+          },
+          {
+            "key": "schematic",
+            "kind": "string",
+            "categoryFields": [
+              "island_topper"
+            ]
+          },
+          {
+            "key": "wood_type",
+            "kind": "enum",
+            "optionsKey": "woodTypes",
+            "categoryFields": [
+              "wood_skin"
+            ]
+          },
+          {
+            "key": "kill_messages",
+            "kind": "map-of",
+            "itemBlueprint": {
+              "kind": "list-string"
+            },
+            "categoryFields": [
+              "kill_message"
+            ]
+          },
+          {
+            "key": "shout_kill_bed_count",
+            "kind": "boolean",
+            "categoryFields": [
+              "kill_message"
+            ]
+          },
+          {
+            "key": "entity_type",
+            "kind": "enum",
+            "optionsKey": "entities",
+            "categoryFields": [
+              "shopkeeper_skin"
+            ]
+          },
+          {
+            "key": "npc_texture",
+            "kind": "string",
+            "categoryFields": [
+              "shopkeeper_skin"
+            ]
+          },
+          {
+            "key": "npc_signature",
+            "kind": "string",
+            "categoryFields": [
+              "shopkeeper_skin"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

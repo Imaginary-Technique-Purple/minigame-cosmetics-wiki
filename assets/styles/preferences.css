@@ -1,0 +1,268 @@
+/* Reader-controlled settings: readable scaling, intentional widths, focus, contrast, and motion. */
+.article pre{overflow:auto;max-width:100%;padding:1rem 1.2rem;border-radius:14px;background:#173125;color:#f5f7e9;line-height:1.55}
+.article pre code{display:block;white-space:pre;font-size:.9em}
+html[data-size="small"] body{font-size:14px}
+html[data-size="standard"] body{font-size:16px}
+html[data-size="large"] body{font-size:19px}
+html[data-width="compact"] .article{max-width:620px}
+html[data-width="standard"] .article{max-width:760px}
+html[data-width="wide"] .article{max-width:940px}
+html[data-theme="contrast"] .mast,html[data-theme="contrast"] .card,html[data-theme="contrast"] dialog{border:2px solid #000}
+html[data-theme="contrast"] .article aside{background:#eee;color:#000;border:2px solid #000}
+:where(a,button,input,select):focus-visible{outline:3px solid #075632;outline-offset:3px}
+html[data-motion="reduced"],html[data-motion="off"]{scroll-behavior:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.card{transition:none!important}}
+
+/* Keep useful page content near the top on every route, including Home. */
+body {
+  overflow-x: clip;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse at 10% 7%, rgba(96, 196, 241, .16), transparent 34rem),
+    radial-gradient(ellipse at 91% 18%, rgba(255, 191, 77, .2), transparent 29rem),
+    radial-gradient(ellipse at 32% 84%, rgba(89, 202, 133, .16), transparent 42rem);
+}
+
+#leaves {
+  z-index: 1;
+}
+
+.mast,
+.content,
+.article,
+footer {
+  position: relative;
+  z-index: 2;
+}
+
+header {
+  z-index: 5;
+}
+
+.mast {
+  isolation: isolate;
+}
+
+.mast::before,
+.mast::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mast::before {
+  width: clamp(11rem, 24vw, 23rem);
+  aspect-ratio: 1;
+  top: -46%;
+  right: 6%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(255,255,255,.82), rgba(255,255,255,.1) 62%, transparent 70%);
+}
+
+.mast::after {
+  left: -5%;
+  right: -5%;
+  bottom: -6.5rem;
+  height: 9rem;
+  border-radius: 50% 50% 0 0 / 68% 68% 0 0;
+  background: linear-gradient(180deg, rgba(119, 216, 151, .28), rgba(83, 181, 120, .06));
+}
+
+.mast-copy,
+.mast > img,
+.mast > .hub-art,
+.mast > .focal-glyph {
+  position: relative;
+  z-index: 1;
+}
+
+.home-page .home-mast {
+  min-height: 0;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  padding: clamp(1.25rem, 3.5vw, 3rem) clamp(1rem, 6vw, 6rem);
+}
+
+.home-page .mast h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1;
+  margin: .45rem 0 .75rem;
+}
+
+.home-page .mast p {
+  font-size: 1rem;
+  margin: .5rem 0;
+}
+
+.home-page .hero-art {
+  width: min(620px, 48vw);
+  max-width: 100%;
+  transform: none;
+}
+
+.home-page .hero-art-fallback {
+  width: min(620px, 48vw);
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #bdefff, #fff0a7 52%, #b8f0bc);
+  color: #08733e;
+  font-size: 5rem;
+}
+
+.home-page .hero-art-fallback[hidden] { display: none; }
+
+.home-page > .content {
+  padding-top: 1rem;
+}
+
+.hub-page .mast,
+.cosmetics-page .mast,
+.guide-page .mast,
+.category-page .mast {
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(130px, 220px);
+  gap: 1.5rem;
+  padding: 1.4rem clamp(1rem, 5vw, 5rem);
+}
+
+.hub-page .mast h1,
+.cosmetics-page .mast h1,
+.guide-page .mast h1,
+.category-page .mast h1 {
+  font-size: clamp(2rem, 4.4vw, 3.6rem);
+  line-height: 1;
+  margin: .35rem 0 .55rem;
+  letter-spacing: -.055em;
+}
+
+.hub-page .mast p,
+.cosmetics-page .mast p,
+.guide-page .mast p,
+.category-page .mast p {
+  font-size: 1rem;
+  margin: .4rem 0;
+}
+
+.hub-page .mast .button,
+.cosmetics-page .mast .button,
+.guide-page .mast .button,
+.category-page .mast .button {
+  margin-top: .5rem;
+  padding: .6rem .85rem;
+}
+
+.hub-page .hub-art,
+.cosmetics-page .hub-art,
+.guide-page .hub-art,
+.category-page .hub-art {
+  width: 100%;
+  height: 145px;
+}
+
+.hub-page .focal-glyph,
+.cosmetics-page .focal-glyph,
+.guide-page .focal-glyph,
+.category-page .focal-glyph {
+  height: 145px;
+  font-size: 5rem;
+}
+
+.hub-page > .content,
+.cosmetics-page > .content {
+  padding-top: 1.5rem;
+}
+
+.guide-page .article,
+.category-page .article {
+  padding-top: 1.25rem;
+}
+
+@media(max-width:850px) {
+  .home-page .home-mast {
+    grid-template-columns: minmax(0, 1fr) minmax(160px, .8fr);
+    padding: 1.25rem;
+  }
+
+  .home-page .hero-art {
+    width: 100%;
+  }
+
+  .hub-page .mast,
+  .cosmetics-page .mast,
+  .guide-page .mast,
+  .category-page .mast {
+    grid-template-columns: minmax(0, 1fr) minmax(100px, 155px);
+    padding: 1.2rem 1.25rem;
+    gap: .75rem;
+  }
+
+  .hub-page .hub-art,
+  .cosmetics-page .hub-art,
+  .guide-page .hub-art,
+  .category-page .hub-art {
+    height: 120px;
+  }
+
+  .hub-page .focal-glyph,
+  .cosmetics-page .focal-glyph,
+  .guide-page .focal-glyph,
+  .category-page .focal-glyph {
+    height: 120px;
+    font-size: 4rem;
+  }
+}
+
+@media(max-width:520px) {
+  .home-page .home-mast {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem;
+  }
+
+  .home-page .mast h1 {
+    font-size: clamp(2.25rem, 10vw, 3.1rem);
+  }
+
+  .home-page .hero-art {
+    width: min(100%, 430px);
+    max-height: 230px;
+    object-fit: cover;
+  }
+
+  .hub-page .mast,
+  .cosmetics-page .mast,
+  .guide-page .mast,
+  .category-page .mast {
+    grid-template-columns: minmax(0, 1fr) 76px;
+    padding: 1rem;
+    gap: .5rem;
+  }
+
+  .hub-page .mast h1,
+  .cosmetics-page .mast h1,
+  .guide-page .mast h1,
+  .category-page .mast h1 {
+    font-size: clamp(1.8rem, 8vw, 2.45rem);
+  }
+
+  .hub-page .hub-art,
+  .cosmetics-page .hub-art,
+  .guide-page .hub-art,
+  .category-page .hub-art {
+    height: 84px;
+  }
+
+  .hub-page .focal-glyph,
+  .cosmetics-page .focal-glyph,
+  .guide-page .focal-glyph,
+  .category-page .focal-glyph {
+    height: 84px;
+    font-size: 3rem;
+  }
+
+  .guide-page .article,
+  .category-page .article {
+    padding-top: .75rem;
+  }
+}

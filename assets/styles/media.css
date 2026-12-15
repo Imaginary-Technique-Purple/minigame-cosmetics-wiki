@@ -1,0 +1,7 @@
+.hero-art{display:block;width:min(760px,58vw);height:auto;border-radius:34px;box-shadow:var(--shadow);transform:rotate(2deg);object-fit:cover}
+.hub-art{display:block;width:min(340px,100%);height:300px;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 22px 14px rgba(34,91,71,.18));justify-self:center}
+.image-fallback{color:var(--muted);font-size:.85rem}
+.image-fallback[hidden]{display:none}
+.image-fallback:not([hidden]){display:block}
+.card-art{width:78px;height:78px;object-fit:contain;image-rendering:pixelated;margin-bottom:.5rem}
+@media(max-width:850px){.hero-art{width:100%;transform:none}.hub-art{height:210px}}
