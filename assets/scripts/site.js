@@ -164,23 +164,7 @@ document.querySelectorAll('.bundled-collection').forEach(collection => {
   });
 });
 
-const revealTargets = document.querySelectorAll(
-  '.fact-grid>div,.quicklink,.doc-object:not(.doc-steps),.doc-steps li,.doc-details,.code-panel,.doc-image,.bundled-collection,.directory-heading,.category-directory>a,.wiki-routes h2,.wiki-routes dl>div'
-);
-if ('IntersectionObserver' in window && revealTargets.length) {
-  const revealObserver = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add('is-visible');
-      revealObserver.unobserve(entry.target);
-    }
-  }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
-  revealTargets.forEach((element, index) => {
-    element.classList.add('motion-reveal');
-    element.style.setProperty('--reveal-delay', `${Math.min(index % 4, 3) * 55}ms`);
-    revealObserver.observe(element);
-  });
-}
+// Instant rendering for documentation content (no scroll-reveal hiding).
 
 const tableBoxes = [...document.querySelectorAll('.table-scroll')]
   .filter(tableBox => tableBox.querySelector('table'));
